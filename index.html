@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arianna Giada Zoccatelli — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <div id="page-loader">
+    <span class="loader-text">Arianna Giada Zoccatelli</span>
+  </div>
+
+  <nav id="nav">
+    <a href="#top" class="nav-logo">AGZ</a>
+    <ul class="nav-links">
+      <li><a href="#about">Chi sono</a></li>
+      <li><a href="#projects">Progetti</a></li>
+      <li><a href="#skills">Competenze</a></li>
+      <li><a href="#contact">Contatti</a></li>
+    </ul>
+    <div class="nav-toggle" id="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">Graphic Designer · Video Editor · Motion Graphics · 3D Modeling</div>
+        <h1 class="hero-title">Arianna Giada<br/> <em>Zoccatelli</em></h1>
+        <p class="hero-copy">
+          Do forma alle idee attraverso immagini, movimento e ritmo.<br>
+          Lavoro tra grafica, video e motion per creare progetti che non siano solo belli, ma che restino.
+Questo portfolio è una selezione del mio percorso.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Contattami</a>
+        </div>
+      </div>
+
+      <div class="hero-side reveal">
+        <div class="hero-card">
+          <div class="hero-card-label">Focus</div>
+          <p>Una raccolta di progetti che attraversano brand identity, motion design e video editing.</p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-label">Approccio</div>
+          <p>Ogni progetto nasce da una struttura: concept, ritmo, tipografia e linguaggio visivo costruiti per durare nel tempo.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <div class="section-label">Chi sono</div>
+      <div>
+        <h2 class="section-title">Ciao mi chiamo<br/><em>Arianna!</em></h2>
+        <p class="section-copy">
+          Fin da piccola sono sempre stata definita una persona creativa. Sono attratta da tutto ciò che ai miei occhi è bello e da tutto ciò che può essere definito arte, in tutte le sue forme.
+        </p>
+      </div>
+    </div>
+
+    <div class="about-grid reveal">
+      <div class="about-panel">
+        <p>
+          Ho frequentato il liceo delle Scienze Umane opzione Economico-Sociale.<br>
+          Dopo i 5 anni ho capito di voler cambiare percorso. Mi ha sempre affascinato la parte più creativa e manuale dei progetti.<br>Per questo motivo, ho deciso di iscrivermi al corso Media Design & CG Animation, dell'ITS Digital Academy Mario Volpato.
+        </p>
+      </div>
+      <div class="about-panel">
+        <div class="stats-grid">
+          <div class="stat-box"><strong>2</strong><span>Anni</span></div>
+          <div class="stat-box"><strong>5+</strong><span>Progetti</span></div>
+          <div class="stat-box"><strong>∞</strong><span>Creatività</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="projects-intro reveal">
+      <div>
+        <div class="section-label" style="margin-bottom:14px;">Progetti</div>
+        <h2 class="section-title" style="margin-bottom:0;">Esplora l'intero<br/><em>portfolio</em></h2>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Tutti</button>
+        <button class="filter-btn" data-filter="graphic">Grafica</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+        <button class="filter-btn" data-filter="motion">Motion</button>
+        <button class="filter-btn" data-filter="3D">3D</button>
+      </div>
+    </div>
+
+    <div class="projects-grid reveal" id="projectsGrid">
+      <a href="progetti/forma-studio.html" class="project-card" data-cat="graphic">
+        <div class="project-bg" style="background-image:linear-gradient(145deg, #0d1d50 0%, #080812 100%);"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="project-tag">Poster Design</span>
+              <span class="project-tag">Grafica</span>
+              <span class="project-tag">2025</span>
+            </div>
+            <h3 class="project-title">C2C <em style="font-style:italic;color:var(--blue);">Festival</em></h3>
+            <p class="project-desc">Una serie di poster progettati per il C2C Festival, costruiti su un linguaggio visivo essenziale e contemporaneo, capace di tradurre l’identità del festival in forma grafica.</p>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="progetti/aurora-campaign.html" class="project-card" data-cat="video">
+        <div class="project-bg" style="background-image:linear-gradient(145deg, #141520 0%, #061838 100%);"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="project-tag">Documentario</span>
+              <span class="project-tag">Video</span>
+              <span class="project-tag">2026</span>
+            </div>
+            <h3 class="project-title">Nati <em style="font-style:italic;color:var(--blue);">dall'Uva</em></h3>
+            <p class="project-desc">Un documentario che esplora il vino come espressione culturale, tra tradizione, territorio e identità.</p>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="progetti/nexus-titles.html" class="project-card" data-cat="motion">
+        <div class="project-bg" style="background-image:linear-gradient(145deg, #0a0520 0%, #08081a 100%);"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="project-tag">Animazione</span>
+              <span class="project-tag">Motion</span>
+              <span class="project-tag">2025</span>
+            </div>
+            <h3 class="project-title">Morphing <em style="font-style:italic;color:var(--blue);">Animation</em></h3>
+            <p class="project-desc">Una breve animazione che esplora la trasformazione di un oggetto in un altro attraverso forme semplici e movimento.</p>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="progetti/rivista-nera.html" class="project-card" data-cat="graphic">
+        <div class="project-bg" style="background-image:linear-gradient(145deg, #120f18 0%, #05050d 100%);"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="project-tag">Visual Identity</span>
+              <span class="project-tag">Grafica</span>
+              <span class="project-tag">2026</span>
+            </div>
+            <h3 class="project-title">Stranger <em style="font-style:italic;color:var(--blue);">Things</em></h3>
+            <p class="project-desc">Progetto di sviluppo di linee guida visive e design di un cofanetto dedicato alla serie Stranger Things, con l’obiettivo di tradurne l’identità in un sistema coerente e applicabile.</p>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="progetti/luce-e-ombra.html" class="project-card" data-cat="3D">
+        <div class="project-bg" style="background-image:linear-gradient(145deg, #181830 0%, #080818 100%);"></div>
+        <div class="project-info">
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="project-tag">Texture</span>
+              <span class="project-tag">3D</span>
+              <span class="project-tag">2025</span>
+            </div>
+            <h3 class="project-title">3D <em style="font-style:italic;color:var(--blue);">Texturing</em></h3>
+            <p class="project-desc">Studio di texturing e lighting su una scena 3D pre-modellata, con l’obiettivo di definirne materiali, atmosfera e resa visiva.</p>
+          </div>
+          <div class="project-arrow">↗</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <div class="section-label">Competenze</div>
+      <div>
+        <h2 class="section-title">Strumenti, processo e<br/><em>pensiero visivo</em></h2>
+        <p class="section-copy">Una panoramica delle competenze e degli approcci che guidano il mio lavoro.</p>
+      </div>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skills-panel">
+        <h3>Graphic Design</h3>
+        <div class="skill-list">
+          <span class="skill-chip">Brand Identity</span>
+          <span class="skill-chip">Tipografia</span>
+          <span class="skill-chip">Illustrator</span>
+          <span class="skill-chip">InDesign</span>
+          <span class="skill-chip">Photoshop</span>
+        </div>
+      </div>
+      <div class="skills-panel">
+        <h3>Video Editing</h3>
+        <div class="skill-list">
+          <span class="skill-chip">Premiere Pro</span>
+          <span class="skill-chip">DaVinci Resolve</span>
+          <span class="skill-chip">Color Correction e Grading</span>
+          <span class="skill-chip">Storytelling</span>
+          <span class="skill-chip">Sound Design</span>
+          <span class="skill-chip">Video Editing</span>
+        </div>
+      </div>
+      <div class="skills-panel">
+        <h3>Motion Graphics</h3>
+        <div class="skill-list">
+          <span class="skill-chip">After Effects</span>
+          <span class="skill-chip">2D Animation</span>
+          <span class="skill-chip">Storyboard</span>
+          <span class="skill-chip">Shape Animation</span>
+          <span class="skill-chip">Art Direction</span>
+          <span class="skill-chip">Rendering</span>
+        </div>
+      </div>
+       <div class="skills-panel">
+        <h3>3D Modeling</h3>
+        <div class="skill-list">
+          <span class="skill-chip">Maya</span>
+          <span class="skill-chip">3D Modeling</span>
+          <span class="skill-chip">3D Texturing</span>
+          <span class="skill-chip">Lighting e Shading</span>
+          <span class="skill-chip">Rendering</span>
+          <span class="skill-chip">Polygonal Modeling</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="contact-grid reveal">
+      <div class="contact-panel">
+        <div class="section-label" style="margin-bottom:16px;">Contatti</div>
+        <h2 class="section-title">Parliamo del tuo<br/><em>progetto</em></h2>
+        <p>
+          Se ti interessa collaborare, sviluppare un progetto o anche solo condividere un'idea, scrivimi.
+        </p>
+        <a href="mailto:ariannazoccatelli1@gmail.com" class="contact-email">ariannazoccatelli1@gmail.com</a>
+        <div>
+          <a href="#projects" class="btn btn-outline">Guarda i progetti</a>
+        </div>
+      </div>
+      <div class="contact-panel">
+        <div class="contact-list">
+          <div class="contact-item"><strong>Disponibilità</strong><span>Aperta a progetti selezionati</span></div>
+          <div class="contact-item"><strong>Località</strong><span>Verona, Italia · Disponibile da remoto</span></div>
+          <div class="contact-item"><strong>Ambiti</strong><span>Grafica · Video · Motion</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Arianna Giada Zoccatelli</span>
+    <span>Indice del portfolio riprogettato per allinearsi alle pagine dei progetti</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
